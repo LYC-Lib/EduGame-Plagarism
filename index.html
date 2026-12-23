@@ -1,0 +1,53 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>CTRL+C · The Death of Originality</title>
+<style>
+*{box-sizing:border-box;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+body{margin:0;overflow:hidden;background:#050713;color:#ffe9b5;font:bold 36px Georgia,serif;user-select:none}
+main{position:absolute;left:50%;top:50%;width:1672px;height:941px;overflow:hidden;transform-origin:center;background:#090f1f}
+section,.full{position:absolute;inset:0;background-size:100% 100%}
+button,.box{font:inherit;color:inherit;background:linear-gradient(#142038,#060a19);border:4px solid #ffc75f;outline:2px solid #201322;box-shadow:inset 0 0 0 5px #080e20,inset 0 0 0 7px #bd8342,0 5px 0 #160d16;border-radius:10px;padding:18px 26px}
+button{cursor:pointer;transition:filter .12s;touch-action:none}
+button:hover,button:focus-visible,.sel{filter:brightness(1.35);outline:6px solid #fff2ac;z-index:4}
+button:active{filter:brightness(1.55)}button:disabled{pointer-events:none}
+.gold{background:linear-gradient(#ffdc80,#e18b22);color:#291323;text-shadow:0 1px #ffedb0}
+.at{position:absolute;display:flex;align-items:center;justify-content:center}
+.row{display:flex;align-items:center;justify-content:center;gap:22px}
+h1,h2,p{margin:0 0 22px}h1{font-size:55px}h2{font-size:44px}p{line-height:1.28}
+small,.small{font:700 28px Arial,sans-serif;letter-spacing:1px}
+#menu{position:absolute;top:16px;right:16px;font-size:37px;padding:10px 21px}
+#shade{display:grid;place-items:center;background:#030412ae;backdrop-filter:blur(4px);z-index:12}
+#shade:empty{display:none}
+.panel{width:1130px;padding:46px;text-align:center;animation:arrive .22s ease-out}
+.panel p{font:34px/1.4 Arial;color:#fff3d9}
+.eyebrow{font:700 26px monospace;color:#ffc664;letter-spacing:4px;margin-bottom:16px}
+.speech{position:absolute;bottom:14px;left:18px;width:1636px;height:214px;display:flex;justify-content:space-between;align-items:center;gap:34px;text-align:left;padding:26px 52px;font-size:46px}
+.speaker{position:absolute;top:-40px;left:36px;padding:12px 36px;font-size:32px}
+.next{color:#ffc25a;animation:pulse .9s infinite alternate}
+@keyframes pulse{to{filter:brightness(1.7);transform:translateY(-6px)}}
+@keyframes arrive{from{transform:translateY(10px);opacity:.3}}
+@keyframes rain{to{background-position:-35px 120px}}
+.rain{position:absolute;left:0;top:180px;width:880px;height:350px;opacity:.22;background:repeating-linear-gradient(105deg,transparent 0 38px,#d7faff 39px,transparent 41px);mask-image:repeating-linear-gradient(transparent 0 25px,black 26px 38px,transparent 41px);animation:rain .45s infinite linear;pointer-events:none}
+.paper{background:linear-gradient(110deg,#ffd393,#ffebba 55%,#edb276);color:#301821;border:6px double #773e22;box-shadow:0 6px 12px #190a0b;font-size:36px;padding:24px}
+.hit{background:transparent;border:0;box-shadow:none;outline:none;padding:0}
+.hit:hover{box-shadow:0 0 24px #ffb733}
+.found{border-radius:50%;background:#12563d;border:4px solid #ffdf8b;pointer-events:none}
+.walk{animation:step .22s infinite alternate}
+@keyframes step{to{margin-top:-9px;rotate:3deg}}
+#hero{pointer-events:none;filter:drop-shadow(0 5px 3px #130822)}
+.strip{display:grid;align-items:stretch;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(3,1fr);gap:4px;padding:10px;background:#291c20;border:6px ridge #ac7038;box-shadow:0 8px 20px #12050d}
+.strip .tile{height:100%}.tile{overflow:hidden;position:relative;padding:0;background:#151725;border:2px dashed #a68968;box-shadow:none;outline:none;border-radius:3px}
+.page{position:absolute;left:0;top:0;width:400%;height:300%;pointer-events:none;background:linear-gradient(105deg,#ebb36e,#ffe7b6,#f1bf75);color:#2c1920;border:10px double #754222;padding:16px}
+.page h1{font-size:46px;line-height:1.05;margin:0 0 10px}
+.print{background:repeating-linear-gradient(#634130 0 5px,transparent 6px 16px);height:95px;opacity:.73}
+.badge{position:absolute;bottom:4px;right:5px;background:#26162a;color:#ffeabc;padding:2px 7px;font:700 23px monospace}
+#ghost{position:absolute;z-index:9;pointer-events:none;opacity:.92;transform:translate(-50%,-55%);filter:drop-shadow(0 10px 10px #160515)}
+mark{background:#ffbd43;color:#261322}
+.answer{font-size:33px;justify-content:flex-start;text-align:left;padding:12px 32px}
+.tag{font:900 45px Georgia;color:white;text-shadow:0 3px #29192b}
+@keyframes strike{0%{transform:translateX(-7%);opacity:0}65%{opacity:1}100%{transform:translateX(5%);opacity:0}}
+.blast{background:linear-gradient(transparent,#fff,transparent);filter:drop-shadow(0 0 30px cyan);animation:strike .55s forwards;pointer-events:none}
+#rotate{display:none}
+@media(orientation:portrait){#rotate{display:block;text-align:center;position:fixed;bottom:8vh;width:100%;font:16px Arial}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<main id="stage"><section id="screen"></section><button id="menu" aria-label="Pause and settings">☰</button><aside id="shade" class="full" role="dialog" aria-live="polite"></aside></main><div id="rotate">Rotate your device for a larger game view.</div>
+<script src="game.js"></script></html>

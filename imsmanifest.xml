@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="NP-LIB-CTRLC-01" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2">
+<metadata><schema>ADL SCORM</schema><schemaversion>1.2</schemaversion></metadata>
+<organizations default="NP"><organization identifier="NP"><title>CTRL+C | The Death of Originality</title>
+<item identifier="case01" identifierref="game"><title>CTRL+C | The Death of Originality</title></item>
+</organization></organizations>
+<resources><resource identifier="game" type="webcontent" adlcp:scormtype="sco" href="index.html">
+<file href="index.html"/>
+<file href="game.js"/>
+<file href="art/board.webp"/>
+<file href="art/compare.webp"/>
+<file href="art/desk.webp"/>
+<file href="art/end.webp"/>
+<file href="art/enemy.webp"/>
+<file href="art/fight.webp"/>
+<file href="art/house.webp"/>
+<file href="art/intro.webp"/>
+<file href="art/records.webp"/>
+</resource></resources></manifest>
